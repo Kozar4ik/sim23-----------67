@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>СІМ 23 | Маркет</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial,sans-serif; }
+html { scroll-behavior:smooth; }
+body { background: linear-gradient(135deg,#141e30,#243b55); color:white; }
+
+/* Меню */
+nav {
+  position: fixed;
+  top:0;
+  width:100%;
+  background: rgba(0,0,0,0.85);
+  padding: 10px 0;
+  text-align:center;
+  z-index:1000;
+}
+nav a {
+  color:white;
+  text-decoration:none;
+  margin:0 15px;
+  font-weight:bold;
+  transition:0.3s;
+}
+nav a:hover { color:#ffcc00; }
+
+/* Секції */
+section {
+  padding:80px 20px;
+  min-height:70vh;
+  text-align:center;
+}
+
+/* Заголовки */
+h1 { font-size:40px; margin-bottom:15px; }
+h2 { font-size:28px; margin-bottom:15px; }
+
+/* Карточки товарів */
+.cards {
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-top:30px;
+}
+.card {
+  background: rgba(255,255,255,0.1);
+  padding:15px;
+  width:220px;
+  border-radius:12px;
+  transition:0.3s;
+}
+.card:hover {
+  transform:scale(1.05);
+  background: rgba(255,255,255,0.2);
+}
+.card img {
+  width:100%;
+  border-radius:8px;
+}
+.card h3 { margin:10px 0 5px; }
+.card p { font-size:14px; }
+.card .price { font-weight:bold; margin-top:5px; }
+
+/* Кнопки */
+button {
+  margin-top:8px;
+  padding:8px 15px;
+  border:none;
+  border-radius:15px;
+  cursor:pointer;
+  background:#ff9900;
+  font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<!-- Меню -->
+<nav>
+  <a href="#home">Головна</a>
+  <a href="#products">Товари</a>
+  <a href="#offers">Акції</a>
+  <a href="#about">Про нас</a>
+</nav>
+
+<!-- Головна -->
+<section id="home">
+  <h1>СІМ 23</h1>
+  <p>Маркет нового покоління у твоєму місті</p>
+</section>
+
+<!-- Товари -->
+<section id="products">
+  <h1>Наші товари</h1>
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce">
+      <h3>🍎 Фрукти</h3>
+      <p>Свіжі яблука, банани та сезонні фрукти.</p>
+      <div class="price">₴35/кг</div>
+      <a href="#fruit"><button>Про товар</button></a>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505">
+      <h3>🥛 Молочні</h3>
+      <p>Молоко, сир та йогурти від перевірених виробників.</p>
+      <div class="price">₴50–120</div>
+      <a href="#milk"><button>Про товар</button></a>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec">
+      <h3>🥖 Випічка</h3>
+      <p>Свіжий хліб, булочки та круасани.</p>
+      <div class="price">₴20–50</div>
+      <a href="#bread"><button>Про товар</button></a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Опис товарів -->
+<section id="fruit">
+  <h2>🍎 Фрукти</h2>
+  <p>В СІМ 23 завжди великий вибір свіжих фруктів: яблука, банани, апельсини, груші та сезонні ягоди.</p>
+</section>
+
+<section id="milk">
+  <h2>🥛 Молочні продукти</h2>
+  <p>Пропонуємо молоко, сир, йогурти, сметану та масло від сертифікованих виробників.</p>
+</section>
+
+<section id="bread">
+  <h2>🥖 Випічка</h2>
+  <p>Щодня свіжа випічка: хліб, булочки, круасани, пиріжки та десерти.</p>
+</section>
+
+<!-- Акції -->
+<section id="offers">
+  <h1>Акції</h1>
+  <p>Щотижня знижки до 20% на популярні товари! Підписуйтесь на наші акції, щоб не пропустити.</p>
+</section>
+
+<!-- Про нас -->
+<section id="about">
+  <h1>Про нас</h1>
+  <p>СІМ 23 — сучасний маркет з широким асортиментом, доступними цінами та швидким обслуговуванням. Ми прагнемо зробити покупки зручними та приємними для всіх.</p>
+</section>
+
+</body>
+</html>
